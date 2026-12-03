@@ -5,6 +5,9 @@ trigger:
 pool:
   vmImage: ubuntu-latest
 
+variables:
+  terraformVersion: '1.9.8'
+
 stages:
 - stage: Validate
   jobs:
@@ -14,8 +17,17 @@ stages:
       displayName: Build de la imagen Docker
 
     - script: |
+        curl -fsSLo terraform.zip https://releases.hashicorp.com/terraform/$(terraformVersion)/terraform_$(terraformVersion)_linux_amd64.zip
+        unzip -o terraform.zip
+        sudo mv terraform /usr/local/bin/
+        terraform -version
+      displayName: Instalar Terraform $(terraformVersion)
+
+    - script: |
         cd terraform
         terraform init -backend=false
         terraform fmt -check
         terraform validate
       displayName: Validar Terraform
+      env:
+        ARM_SUBSCRIPTION_ID: '00000000-0000-0000-0000-000000000000'   # valor ficticio, solo para validar
