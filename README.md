@@ -4,7 +4,7 @@ Este repositorio contiene una práctica integral que simula el ciclo de vida com
 
 ---
 
-## 🏗️ Arquitectura y Estructura del Proyecto
+## Arquitectura y Estructura del Proyecto
 
 ```text
 practica-devops-plus/
@@ -25,7 +25,7 @@ practica-devops-plus/
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Infraestructura como Código:** Terraform
 * **Contenedores:** Docker
@@ -35,7 +35,7 @@ practica-devops-plus/
 
 ---
 
-## 🚀 Guía de Ejecución Rápida
+## Guía de Ejecución Rápida
 
 ### 1. Infraestructura con Terraform
 Inicializa y aprovisiona los recursos definidos en `terraform/`:
@@ -82,7 +82,7 @@ Este repositorio contiene una práctica integral que simula el ciclo de vida com
 
 ---
 
-## 🏗️ Arquitectura y Estructura del Proyecto
+## Arquitectura y Estructura del Proyecto
 
 ```text
 practica-devops-plus/
@@ -103,7 +103,7 @@ practica-devops-plus/
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Infraestructura como Código:** Terraform
 * **Contenedores:** Docker
@@ -113,7 +113,7 @@ practica-devops-plus/
 
 ---
 
-## 🚀 Guía de Ejecución Rápida
+## Guía de Ejecución Rápida
 
 ### 1. Infraestructura con Terraform
 Inicializa y aprovisiona los recursos definidos en `terraform/`:
@@ -154,11 +154,11 @@ El archivo `azure-pipelines.yml` está configurado para ejecutarse automáticame
 
 ---
 
-## 🔒 Buenas Prácticas Aplicadas
+## Buenas Prácticas Aplicadas
 * **Inmutabilidad y optimización:** Uso de imágenes base ligeras (`nginx:alpine`) y archivo `.dockerignore`.
 * **Separación de responsabilidades:** Código de aplicación, manifiestos de orquestación e infraestructura desacoplados en carpetas independientes.
 * **Seguridad:** Sin credenciales hardcodeadas; preparado para gestión de secretos mediante variables de entorno o Azure Key Vault.
-## 🔒 Buenas Prácticas Aplicadas
+## Buenas Prácticas Aplicadas
 * **Inmutabilidad y optimización:** Uso de imágenes base ligeras (`nginx:alpine`) y archivo `.dockerignore`.
 * **Separación de responsabilidades:** Código de aplicación, manifiestos de orquestación e infraestructura desacoplados en carpetas independientes.
 * **Seguridad:** Sin credenciales hardcodeadas; preparado para gestión de secretos mediante variables de entorno o Azure Key Vault.
